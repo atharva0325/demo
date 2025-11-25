@@ -1,3 +1,3 @@
 # demo
 Demo repository for learning.
-Owner - Atharva
+Owner - Atharva Shinde
